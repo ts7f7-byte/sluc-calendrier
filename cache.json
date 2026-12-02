@@ -292,7 +292,7 @@
   },
   {
    "uid": "lnb-30182@sluc-nancy-calendrier",
-   "start_utc": "2027-01-09T19:00:00.000Z",
+   "start_utc": "2027-01-09T17:30:00.000Z",
    "date": "2027-01-09",
    "home": true,
    "title": "Nancy - Le Mans",
@@ -304,7 +304,7 @@
   },
   {
    "uid": "lnb-30186@sluc-nancy-calendrier",
-   "start_utc": "2027-01-16T19:00:00.000Z",
+   "start_utc": "2027-01-16T17:30:00.000Z",
    "date": "2027-01-16",
    "home": false,
    "title": "Cholet - Nancy",
@@ -316,7 +316,7 @@
   },
   {
    "uid": "lnb-30198@sluc-nancy-calendrier",
-   "start_utc": "2027-01-23T19:00:00.000Z",
+   "start_utc": "2027-01-23T17:00:00.000Z",
    "date": "2027-01-23",
    "home": true,
    "title": "Nancy - Chalon/Saône",
@@ -328,7 +328,7 @@
   },
   {
    "uid": "lnb-30205@sluc-nancy-calendrier",
-   "start_utc": "2027-01-30T19:00:00.000Z",
+   "start_utc": "2027-01-30T17:00:00.000Z",
    "date": "2027-01-30",
    "home": false,
    "title": "Limoges - Nancy",
