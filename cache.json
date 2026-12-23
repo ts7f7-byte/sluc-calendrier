@@ -119,6 +119,78 @@
    "description": "FIBA Europe Cup – Groupe D",
    "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
    "cancelled": false
+  },
+  {
+   "uid": "fiba-135629@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-01-06",
+   "home": false,
+   "title": "SL Benfica - Nancy",
+   "competition": "FIBA Europe Cup",
+   "location": "Pavilhao Fidelidade, Lisbon",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
+  },
+  {
+   "uid": "fiba-135634@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-01-13",
+   "home": true,
+   "title": "Nancy - Trepca",
+   "competition": "FIBA Europe Cup",
+   "location": "Palais des Sports Jean Weille, Nancy",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
+  },
+  {
+   "uid": "fiba-135630@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-01-20",
+   "home": true,
+   "title": "Nancy - Dziki Warszawa",
+   "competition": "FIBA Europe Cup",
+   "location": "Palais des Sports Jean Weille, Nancy",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
+  },
+  {
+   "uid": "fiba-135627@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-01-27",
+   "home": true,
+   "title": "Nancy - SL Benfica",
+   "competition": "FIBA Europe Cup",
+   "location": "Palais des Sports Jean Weille, Nancy",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
+  },
+  {
+   "uid": "fiba-135636@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-02-03",
+   "home": false,
+   "title": "Trepca - Nancy",
+   "competition": "FIBA Europe Cup",
+   "location": "Minatori, Mitrovica",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
+  },
+  {
+   "uid": "fiba-135633@sluc-nancy-calendrier",
+   "start_utc": null,
+   "date": "2027-02-10",
+   "home": false,
+   "title": "Dziki Warszawa - Nancy",
+   "competition": "FIBA Europe Cup",
+   "location": "",
+   "description": "FIBA Europe Cup – Groupe L",
+   "url": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games",
+   "cancelled": false
   }
  ],
  "lnb": [
